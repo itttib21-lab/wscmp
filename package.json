@@ -1,0 +1,13 @@
+{
+  "name": "soccer-champs-duo-league",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first two-manager league companion prototype for Soccer Champs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
