@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b2922" />
+    <meta name="description" content="Два менеджера, две разные команды и одна общая футбольная лига." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Лига на двоих — Soccer Champs</title>
+  </head>
+  <body>
+    <div id="app" aria-live="polite"></div>
+
+    <dialog id="entry-dialog" class="entry-dialog" aria-labelledby="dialog-title">
+      <form id="entry-form" class="entry-form">
+        <button class="dialog-close icon-button" type="button" data-action="close-dialog" aria-label="Закрыть">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+        <div class="dialog-mark" aria-hidden="true"><span>SC</span><i></i></div>
+        <p class="eyebrow">ЛИГА НА ДВОИХ</p>
+        <h2 id="dialog-title">Создать комнату</h2>
+        <p class="dialog-intro" id="dialog-intro">Сначала назови себя — потом выберешь клуб и пригласишь второго менеджера.</p>
+        <label class="field-label" for="manager-name">Имя менеджера</label>
+        <input id="manager-name" name="name" type="text" maxlength="20" placeholder="Например, Alex" autocomplete="nickname" required />
+        <div id="room-code-field" class="room-code-field" hidden>
+          <label class="field-label" for="room-code-input">Код комнаты</label>
+          <input id="room-code-input" name="code" type="text" maxlength="6" placeholder="A7K4QD" autocapitalize="characters" autocomplete="off" />
+        </div>
+        <p class="dialog-error" id="dialog-error" role="alert"></p>
+        <button class="button button-lime dialog-submit" id="dialog-submit" type="submit">Создать комнату <span aria-hidden="true">↗</span></button>
+        <p class="dialog-footnote">Оба менеджера выбирают разные клубы в одной лиге.</p>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Лига на двоих — Soccer Champs",
+  "short_name": "Лига на двоих",
+  "description": "Общий сезон для двух менеджеров в одной футбольной лиге.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f6f1",
+  "theme_color": "#0b2922",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
